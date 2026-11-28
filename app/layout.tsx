@@ -2,49 +2,41 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Toaster } from "react-hot-toast";
 
+const siteUrl = "https://portfolio-tan-iota-17.vercel.app";
+const siteTitle = "Hussain Murtaza | Full-Stack Developer in Karachi, Pakistan";
+const siteDescription =
+  "Hussain Murtaza is a full-stack web developer based in Karachi, Pakistan. He builds web applications with Next.js, React, TypeScript, Node.js, Prisma, and PostgreSQL.";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hussain.dev"),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "Hussain — Fullstack Developer | React, Next.js, Node.js",
-    template: "%s | Hussain",
+    default: siteTitle,
+    template: "%s | Hussain Murtaza",
   },
-  description:
-    "Fullstack Developer with 3+ years of experience building scalable web applications using React, Next.js, Node.js, TypeScript, PostgreSQL, and Prisma. Available for full-time roles and freelance projects.",
+  description: siteDescription,
   keywords: [
-    "Fullstack Developer",
-    "React Developer",
+    "Hussain Murtaza",
+    "Full-Stack Developer Karachi",
     "Next.js Developer",
-    "Node.js Developer",
+    "React Developer",
     "TypeScript Developer",
-    "Web Developer Pakistan",
-    "Frontend Developer",
-    "Backend Developer",
-    "Full Stack Engineer",
-    "Portfolio",
-    "Hussain",
-    "Hire Developer",
-    "Remote Developer",
-    "Freelance Developer",
-    "React Next.js Developer",
-    "Prisma PostgreSQL Developer",
+    "Node.js Developer",
   ],
-  authors: [{ name: "Hussain", url: "https://github.com/hussainmurtaza786" }],
-  creator: "Hussain",
-  publisher: "Hussain",
+  authors: [{ name: "Hussain Murtaza", url: "https://github.com/hussainmurtaza786" }],
+  creator: "Hussain Murtaza",
+  publisher: "Hussain Murtaza",
   openGraph: {
-    title: "Hussain — Fullstack Developer | React, Next.js, Node.js",
-    description:
-      "Fullstack Developer with 3+ years of experience building scalable web applications with React, Next.js, and Node.js.",
-    url: "https://hussain.dev",
-    siteName: "Hussain — Fullstack Developer",
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl,
+    siteName: "Hussain Murtaza — Full-Stack Developer",
     type: "website",
-    locale: "en_US",
+    locale: "en_PK",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hussain — Fullstack Developer | React, Next.js, Node.js",
-    description:
-      "Fullstack Developer with 3+ years of experience building scalable web applications with React, Next.js, and Node.js.",
+    title: siteTitle,
+    description: siteDescription,
   },
   robots: {
     index: true,
@@ -58,7 +50,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://hussain.dev",
+    canonical: siteUrl,
   },
 };
 
