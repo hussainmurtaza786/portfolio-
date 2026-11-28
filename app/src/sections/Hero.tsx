@@ -75,7 +75,7 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.1 }}
           className="font-display font-extrabold text-6xl md:text-8xl lg:text-9xl leading-none mb-6 tracking-tight"
         >
-          <span className="text-text-primary">Hussain</span>
+          <span className="text-text-primary">Hussain Murtaza</span>
         </motion.h1>
 
         {/* Type animation */}
@@ -111,9 +111,9 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.4 }}
           className="max-w-2xl text-text-secondary text-base md:text-lg leading-relaxed mb-12"
         >
-          Fullstack Developer with 3+ years of experience crafting high-performance
-          web applications. Passionate about clean code, and turning complex
-          problems into elegant solutions.
+          Full-stack web developer based in Karachi, Pakistan, focused on building
+          reliable and polished web applications with React, Next.js,
+          TypeScript, and Node.js.
         </motion.p>
 
         {/* CTA buttons */}
@@ -138,7 +138,7 @@ export default function Hero() {
             className="flex items-center gap-2 px-8 py-4 border border-border rounded-xl text-text-primary font-semibold text-base hover:border-accent/40 hover:bg-accent/5 transition-all duration-300 font-body"
           >
             {copied ? <CheckCheck size={16} className="text-highlight" /> : <Copy size={16} />}
-            {copied ? "Copied!" : "Hussain.dev"}
+            {copied ? "Copied!" : "Copy email"}
           </motion.button>
         </motion.div>
 
